@@ -28,7 +28,7 @@ Ini yang membedakan reel ratusan ribu suka dari animasi balok biasa. `periksa` t
 
 1. **Jangan mengganti mesin.** Kalau render terasa lama, itu wajar dan berjalan di latar belakang. Jangan pernah menggantinya dengan Pillow, matplotlib, HTML, atau gambar 2D. Kalau `siap` gagal, laporkan pesan galatnya apa adanya lalu berhenti.
 2. **Idenya harus baru.** Folder ini sengaja tidak berisi naskah jadi untuk ditiru. Potongan di bawah hanya menunjukkan cara menulis perintah, bukan ide. Jangan memakai isi potongan itu (kata, tempat, tokoh, urutannya).
-3. **Teksnya milik pengguna atau bebas.** Pakai kalimat pengguna, puisi yang kamu tulis untuk mereka, pantun, atau karya lama yang bebas hak cipta. Kalau mereka menyebut lagu yang masih berhak cipta, jangan menyalin liriknya. Tulis kalimat baru dengan rasa yang sama, dan sarankan lagu aslinya dipasang dari pustaka musik Instagram saat mengunggah.
+3. **Teksnya ditentukan pengguna.** Kalau pengguna mengirim teks, atau memintanya disalin utuh, salin persis kata demi kata dan beri kredit lagu di caption seperti di PROMPT-MULAI. Jangan membuang kata sambung (does, the, it's, 'cause, you), jangan memparafrase, jangan mengubah angka waktu. Kalau pengguna belum mengirim teks, baru pakai kalimat pengguna, puisi yang kamu tulis untuk mereka, pantun, atau karya lama yang bebas hak cipta — dan untuk lagu berhak cipta tulis kalimat baru dengan rasa yang sama.
 4. **Jangan meniru tokoh atau gim yang ada.** Semua blok, tokoh, dan huruf di sini rancangan sendiri. Jangan menulis nama atau logo gim di video.
 5. **Jangan melempar pekerjaan balik.** Pengguna sudah mengirim sound, jadi jangan bertanya konsep, warna, atau kata. Putuskan sendiri, ceritakan dalam dua kalimat, kirim pratinjau, lalu teruskan ke render penuh kecuali mereka minta berubah. Bertanya hanya kalau sound tidak terbaca, atau kalau itu suara mereka sendiri dan kata-katanya tidak bisa dikenali.
 
@@ -61,7 +61,7 @@ Sound boleh mp3, wav, m4a, ogg, atau video mp4 dan mov. Tanpa sound: pakai `pyth
 
 Yang tidak bisa diketahui: judul lagu, arti lagu, alat musik satu per satu, dan suasana hati yang pasti. Mayor atau minor hanya kira-kira. Tempo kadang terbaca dua kali atau setengahnya, potongannya tetap pas. Jangan mengaku mendengar lebih dari ini.
 
-**Kata di layar.** Kalau sound itu lagu atau rekaman orang lain, tulis kalimat baru yang serasa, jangan menyalin kata-katanya. Kalau itu suara pengguna sendiri, tampilkan kata mereka tepat saat diucapkan.
+**Kata di layar.** Kalau pengguna sudah mengirim teks, tulis persis apa adanya dan taruh tepat saat kata itu diucapkan — jangan diganti kata lain. Kalau belum, tulis kalimat baru yang serasa; jangan menyalin kata-kata lagu berhak cipta.
 
 ## Langkah 1: ide
 
@@ -80,11 +80,11 @@ Lalu tulis 6 ide pendek dengan bantuan kartu. Tiga di antaranya harus memakai be
 
 Ide biasa: empat pemandangan bagus berjajar. Ide kuat: satu benda atau satu tokoh dibawa dari awal sampai akhir, dan artinya berubah.
 
-**Kalau soundnya lagu yang dinyanyikan, ceritanya WAJIB mengikuti isi lagu itu,** bukan cerita lain yang hanya pas ketukannya. Bagi lagu per kalimat nyanyian. Untuk tiap kalimat tulis: kejadian apa yang diceritakan, gambarnya apa di dunia balok, lalu kata barumu sendiri yang rasanya sama, dalam bahasa yang sama dengan lagunya kecuali pengguna minta lain. Kata muncul satu per satu tepat saat vokal masuk, seperti tipografi lirik. Lirik aslinya tetap tidak ditulis, dan jangan menerjemahkannya kata demi kata. Kalau arti lagunya tidak kamu ketahui, tanya pengguna satu kalimat: lagu ini tentang apa?
+**Kalau soundnya lagu yang dinyanyikan, ceritanya WAJIB mengikuti isi lagu itu,** bukan cerita lain yang hanya pas ketukannya. Bagi lagu per kalimat nyanyian. Untuk tiap kalimat tulis: kejadian apa yang diceritakan, gambarnya apa di dunia balok, lalu kata yang dipakai — kalau pengguna mengirim teksnya, tulis persis; kalau tidak, tulis kata barumu sendiri yang rasanya sama. Kata muncul satu per satu tepat saat vokal masuk, seperti tipografi lirik. Jangan menerjemahkannya kata demi kata. Kalau arti lagunya tidak kamu ketahui, tanya pengguna satu kalimat: lagu ini tentang apa?
 
 ## Langkah 2: susunan
 
-- Teks 10 sampai 18 kata (lagu yang padat boleh sampai 30), dibagi ke 6 sampai 10 adegan, tiap adegan 2 sampai 3,5 detik dan paling banyak 3 kata.
+- Teks 10 sampai 18 kata (lagu yang padat boleh sampai 30), dibagi ke 6 sampai 10 adegan, tiap adegan 2 sampai 3,5 detik dan paling banyak 3 kata. Kalau pengguna mengirim teks, teks itu yang memimpin: satu baris lirik dipecah mengikuti tarikan vokal di sound, potong di jeda napas, bukan di hitungan kata. Batas 3 kata per adegan tidak berlaku kalau barisnya lebih panjang. Yang wajib: tidak ada satu kata pun yang hilang, dibuang, atau diganti, dan tiap kata mendarat tepat saat diucapkan.
 - Satu kata kunci per adegan dibuat besar (`huruf='padat'`). Kata pengantar (lewat, selalu, di) kecil di atasnya (`huruf='piksel'`), mendarat satu ketuk lebih dulu.
 - Jumlah dan lama adegan ikut peta sound. Tiap kata mendarat di salah satu `d.hentakan`, beri jarak sedikitnya satu ketuk antar kata, dan sisakan 1 detik untuk membaca kata terakhir.
 - Tiap adegan memakai langit dan warna yang berbeda jauh dari adegan sebelumnya.
