@@ -1,0 +1,10 @@
+__pycache__/
+.mesin/
+kerja/
+*.mp3
+*.wav
+*.m4a
+*.mp4
+*.peta.json
+naskah.py
+.setelan*

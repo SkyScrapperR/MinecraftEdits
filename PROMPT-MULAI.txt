@@ -1,0 +1,18 @@
+Ambil dulu skillnya: git clone https://github.com/SkyScrapperR/minecraftedits (kalau foldernya sudah ada, jalankan git pull di dalamnya). Aku kirim satu sound, kamu siapkan semuanya: konsep, kata, dunia, adegan, kamera, caption. Baca SKILL.md sampai habis dulu, lalu kerjakan:
+
+1. Masuk ke folder skill itu dan jalankan: python buat.py siap
+   Ini memasang Blender sekitar 430 MB, sekali saja. Kalau gagal, kirim pesan galatnya ke aku apa adanya lalu berhenti.
+2. Jalankan: python buat.py dengar NAMA-SOUND.mp3
+   Baca hasilnya. Pilih sendiri satu konsep baru yang lahir dari bunyi itu dan ceritakan ke aku dalam dua kalimat. Jangan bertanya konsep ke aku.
+3. Baca lagi bagian Standar gambar di SKILL.md, lalu tulis naskah.py sendiri dari nol: 7 sampai 9 tempat berbeda untuk 20 detik, dunia penuh, kamera terbang, kejutan ukuran di akhir. Bangun paling sedikit satu benda khusus yang belum ada di daftar benda. Perubahan dunia terbesar harus jatuh di ledakan sound.
+4. Jalankan: python buat.py periksa
+   Ulangi sampai LULUS, buka gambar kerja/lembar.png, cocokkan dengan delapan butir Standar gambar, lalu perbaiki butir yang paling lemah. Lakukan sedikitnya dua putaran.
+5. Jalankan: python buat.py coba
+   Kirim video pratinjaunya ke aku.
+6. Langsung teruskan: python buat.py video
+   Ini lama, bisa satu jam atau lebih. Kalau komputernya lambat: python buat.py video cepat. Pantau dengan python buat.py status. Jangan dihentikan.
+7. Kirim video, gambar sampul, dan caption dalam satu pesan.
+
+Aturan keras: jangan mengganti Blender dengan Pillow, HTML, matplotlib, atau gambar 2D apa pun. Jangan menyalin lirik lagu orang. Jangan meniru tokoh atau logo gim.
+
+Soundnya:
