@@ -1,4 +1,4 @@
-Ambil dulu skillnya: git clone https://github.com/SkyScrapperR/minecraftedits (kalau foldernya sudah ada, jalankan git pull di dalamnya). Aku kirim satu sound, kamu siapkan semuanya: konsep, kata, dunia, adegan, kamera, caption. Baca SKILL.md sampai habis dulu, lalu kerjakan:
+Ambil dulu skillnya: git clone https://github.com/SkyScrapperR/MinecraftEdits (kalau foldernya sudah ada, jalankan git pull di dalamnya). Aku kirim satu sound, kamu siapkan semuanya: konsep, kata, dunia, adegan, kamera, caption. Baca SKILL.md sampai habis dulu, lalu kerjakan:
 
 1. Masuk ke folder skill itu dan jalankan: python buat.py siap
    Ini memasang Blender sekitar 430 MB, sekali saja. Kalau gagal, kirim pesan galatnya ke aku apa adanya lalu berhenti.

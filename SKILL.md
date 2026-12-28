@@ -9,7 +9,7 @@ Pengguna cukup mengirim satu sound. Kamu yang menyiapkan semuanya: konsep, kata,
 
 ## Mesinnya di mana
 
-Panduan ini butuh berkas `buat.py`, `ide.py`, dan folder `lirik3d` di folder yang sama. Kalau ketiganya tidak ada di samping berkas ini, ambil dari repo: `git clone https://github.com/SkyScrapperR/minecraftedits`. Kalau tidak bisa diambil, minta pengguna mengirim foldernya. Jangan menulis mesin pengganti sendiri.
+Panduan ini butuh berkas `buat.py`, `ide.py`, dan folder `lirik3d` di folder yang sama. Kalau ketiganya tidak ada di samping berkas ini, ambil dari repo: `git clone https://github.com/SkyScrapperR/MinecraftEdits`. Kalau tidak bisa diambil, minta pengguna mengirim foldernya. Jangan menulis mesin pengganti sendiri.
 
 ## Standar gambar, baca sebelum menulis
 
