@@ -13,6 +13,6 @@ Ambil dulu skillnya: git clone https://github.com/SkyScrapperR/MinecraftEdits (k
    Ini lama, bisa satu jam atau lebih. Kalau komputernya lambat: python buat.py video cepat. Pantau dengan python buat.py status. Jangan dihentikan.
 7. Kirim video, gambar sampul, dan caption dalam satu pesan.
 
-Aturan keras: jangan mengganti Blender dengan Pillow, HTML, matplotlib, atau gambar 2D apa pun. Jangan menyalin lirik lagu orang. Jangan meniru tokoh atau logo gim.
+Aturan keras: jangan mengganti Blender dengan Pillow, HTML, matplotlib, atau gambar 2D apa pun. Jika menyalin lirik lagu orang tulis di caption dengan cr: nama lagu dan penyanyi. boleh meniru tokoh/gim tetapi nanti lampirkan di caption sumbernya.
 
 Soundnya:
