@@ -122,7 +122,7 @@ Sumbu: x ke kanan, y menjauh dari kamera, z ke atas. Satu satuan satu balok. `ha
 
 **Kata:** `d.kata(teks, (x, y, z), blok, huruf, tepi, muncul, tepat=detik mendarat, ...)`, atau `mulai=` detik mulai bergerak
 - Kosongkan `tinggi`: ukurannya dihitung supaya selebar `pas` layar (0.8 bawaan, 0.45 untuk kata kecil).
-- `huruf`: padat (tinggi rapat, untuk kata kunci), piksel (kotak bersih, untuk kata kecil), gempal (bulat tebal, bagus dilihat dari atas), tebal, serif, miring. Kalau `tinggi` diisi, itu tinggi huruf besar dalam balok.
+- `huruf`: padat (tinggi rapat, untuk kata kunci), piksel (kotak bersih, untuk kata kecil), gempal (bulat tebal, bagus dilihat dari atas), tebal, serif, miring, poppins (ExtraBold), baloo (Bold), nunito (Black). Kalau `tinggi` diisi, itu tinggi huruf besar dalam balok. Gaya baru ditambah dengan `python3 alat/font_ke_bitmap.py <berkas-fon> <nama-gaya> [berat]`, lalu dipakai lewat `huruf='<nama-gaya>'`.
 - `blok` boleh daftar warna dari atas ke bawah: `blok=('#ffe071', '#ffb03a', '#f7702f')`. `sisi='#a83426'` warna samping huruf, `tebal=4` ketebalannya.
 - `muncul`: naik, jatuh, rakit (balok huruf terbang masuk), susun, nyala, ketik, ada. `hilang=('rontok', detik)`, juga buyar, tenggelam, padam, ciut.
 - Beberapa baris selebar sama: `d.tumpuk(['BARIS SATU', 'DUA'], (x, y, z), lebar=12, tepat=[d.ketuk[1], d.hentakan[0]], huruf='padat', blok=..., tepi=...)`.
