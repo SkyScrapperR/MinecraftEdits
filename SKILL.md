@@ -9,7 +9,7 @@ Pengguna cukup mengirim satu sound. Kamu yang menyiapkan semuanya: konsep, kata,
 
 ## Mesinnya di mana
 
-Panduan ini butuh berkas `buat.py`, `ide.py`, dan folder `lirik3d` di folder yang sama. Kalau ketiganya tidak ada di samping berkas ini, ambil dari repo: `git clone https://github.com/SkyScrapperR/MinecraftEdits`. Kalau tidak bisa diambil, minta pengguna mengirim foldernya. Jangan menulis mesin pengganti sendiri.
+Panduan ini butuh berkas `buat.py`, `ide.py`, dan folder `lirik3d` di folder yang sama. Kalau ketiganya tidak ada di samping berkas ini, cari dulu di `/mnt/project-files/skill-video-lirik/video-lirik-dunia-3d/`, lalu salin seluruh folder itu ke folder kerja. Kalau di sana juga tidak ada, minta pengguna mengirim `video-lirik-dunia-3d.zip`. Jangan menulis mesin pengganti sendiri.
 
 ## Standar gambar, baca sebelum menulis
 
@@ -19,7 +19,7 @@ Ini yang membedakan reel ratusan ribu suka dari animasi balok biasa. `periksa` t
 2. **Dunia penuh.** Tidak boleh ada bidang kosong lebih dari sepertiga layar selain langit atau air. Tanah selalu ditumbuhi `rumput(...)` ratusan sampai ribuan rumpun dan bunga. Kampung berisi 10 rumah atau lebih, lampu gantung, warung, pohon, asap.
 3. **Tiga lapis kedalaman.** Depan dekat dan kabur (bunga, lentera, tepi atap), tengah tajam (kata dan tokoh), belakang berkabut (rumah, bukit, matahari). Pakai `d.fokus(...)` di hampir semua adegan.
 4. **Kamera bersudut.** Mulai jauh, rendah, atau tepat di atas, lalu terbang ke posisi baca dengan `miring` berubah 5 sampai 25 derajat. Jangan berdiri lurus di depan kata. Masuk dan keluar adegan dengan `d.sabet`.
-5. **Kata besar dan bertingkat.** Kata kunci memakai `huruf='padat'` dan mengisi 70 sampai 88% lebar layar. Kata kecil di atasnya memakai `huruf='piksel'` dengan `tepi` gelap. Beri warna bertingkat dan `sisi` yang berlawanan.
+5. **Teks DIBANGUN jadi bagian dunia, bukan papan melayang.** Ini pembeda terbesar dari animasi balok biasa. Jangan taruh kata mengambang di udara menghadap kamera. Bangun huruf sebagai benda di dunia: berdiri di permukaan (tanah, air, dermaga) seperti papan, rebah di tanah dengan `dongak=-90` (bagus untuk adegan dari atas), berdiri besar sebagai siluet di depan matahari, atau menempel di bangunan. Pakai `muncul='ada'` atau `'rakit'` supaya huruf tampak sudah terpasang lalu disingkap gerak kamera, bukan mengetik di udara. Beri huruf BAHAN dunia lewat `blok`: `'batu_gelap'` (siluet di depan cahaya terang), `'emas'`, `'papan'`/`'kayu'`, `'es'`, `'bata'`, atau `'cahaya'` dan warna menyala untuk malam, bukan warna polos. GANTI bahan dan `huruf` tiap adegan (padat, gempal, tebal, serif, dan satu kata `'miring'` seperti tulisan tangan), supaya terasa seperti tipografi lirik yang digarap. Kata kunci mengisi kira-kira 35 sampai 55% lebar layar dan harus terbaca utuh sekilas di layar ponsel: jangan tertutup tokoh atau kata lain, dan beri `tepi` atau warna kontras kalau latarnya seramai atau seterang hurufnya (huruf gelap di depan matahari putih, huruf terang di malam). Kata kecil di atasnya memakai `huruf='piksel'`.
 6. **Cahaya berani.** Matahari rendah di belakang kata, atau malam gelap dengan lampu hangat. Terang dan gelap harus jauh berbeda antar adegan.
 7. **Satu perubahan balok demi balok** dengan `rontok`: dunia tersusun dari langit atau runtuh tepat di ledakan sound.
 8. **Kejutan ukuran di adegan terakhir.** Kamera mundur jauh dan dunia tadi ternyata bagian dari sesuatu yang jauh lebih besar.
