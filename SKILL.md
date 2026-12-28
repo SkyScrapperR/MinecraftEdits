@@ -9,7 +9,7 @@ Pengguna cukup mengirim satu sound. Kamu yang menyiapkan semuanya: konsep, kata,
 
 ## Mesinnya di mana
 
-Panduan ini butuh berkas `buat.py`, `ide.py`, dan folder `lirik3d` di folder yang sama. Kalau ketiganya tidak ada di samping berkas ini, cari dulu di `/mnt/project-files/skill-video-lirik/video-lirik-dunia-3d/`, lalu salin seluruh folder itu ke folder kerja. Kalau di sana juga tidak ada, minta pengguna mengirim `video-lirik-dunia-3d.zip`. Jangan menulis mesin pengganti sendiri.
+Panduan ini butuh berkas `buat.py`, `ide.py`, dan folder `lirik3d` di folder yang sama. Kalau ketiganya tidak ada di samping berkas ini, ambil dari repo: `git clone https://github.com/SkyScrapperR/MinecraftEdits`. Kalau tidak bisa diambil, minta pengguna mengirim foldernya. Jangan menulis mesin pengganti sendiri.
 
 ## Standar gambar, baca sebelum menulis
 
